@@ -1,0 +1,21 @@
+# C
+password-strength-nn
+*.o
+*.out
+
+# Java
+*.class
+
+# Go
+password-strength-nn-go
+
+# Kotlin
+*.jar
+
+# TypeScript / Node
+node_modules/
+*.js.map
+*.d.ts
+
+# OS
+.DS_Store
